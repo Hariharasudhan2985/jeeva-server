@@ -1,1 +1,1 @@
-# jeeva-server
+# server
